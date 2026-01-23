@@ -13,4 +13,36 @@ This project demonstrates how to deploy a static website using **Nginx inside Do
 
 ## 🏗️ Architecture
 
+Developer (WSL)
+
+│
+
+│ git push
+▼
+
+GitHub Repository
+
+│
+
+│ Webhook
+▼
+
+Jenkins (on EC2)
+
+│
+
+│ Build Docker Image
+
+│ Push to Docker Hub
+
+▼
+Docker Hub(
+
+│
+
+│ Pull latest image(Nginx Conatiner)
+▼
+
+Public Access(Static Website Using Nginx)
+
 
