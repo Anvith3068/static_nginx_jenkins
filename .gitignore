@@ -1,0 +1,44 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Node (if ever added)
+node_modules/
+
+# Python (if ever added)
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+.env.*
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Jenkins
+jenkins_home/
+
+# Docker
+*.tar
+
+# SSH keys
+*.pem
+*.ppk
+
+# Terraform (if added later)
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+
+# Backup files
+*.bak
+*.tmp
+
+# Git internal (extra safety)
+.git/
+
