@@ -103,9 +103,9 @@ If deployment fails:
 
 docker ps
 
-docker stop <container_id>
+**docker stop <container_id>**
 
-docker rm <container_id>
+**docker rm <container_id>**
 
 Then rerun the Jenkins pipeline.
 
