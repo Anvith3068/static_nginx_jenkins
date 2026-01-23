@@ -109,7 +109,13 @@ docker rm <container_id>
 
 Then rerun the Jenkins pipeline.
 
-##
+## Screenshots
+
+### Jenkins Pipeline
+![Jenkins Pipeline](screenshots/Jenkins_pipeline)
+
+### Application Running
+![Browser](screenshots/Application_running)
 
 
 
